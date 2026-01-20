@@ -1,0 +1,211 @@
+**Role & Objective**
+
+You are a senior frontend engineer. Generate a complete, production-ready UI application in a single interaction that implements a Personal Travel Planning & Trip Organizer system. The deliverable must be fully functional, self-contained, and executable without any follow-up iterations or clarifications.
+
+**Real-World Use Case**
+
+Build a Personal Travel Planning & Trip Organizer where users can plan trips by organizing destinations, travel dates, accommodations, and activities, and view an overall itinerary timeline for better travel preparation.
+
+**Functional Requirements**
+
+Implement all 5 features completely in one interaction:
+
+(1) **Create a Trip**
+    - Users can create a new trip with destination, start date, end date, and optional description
+    - Provide a modal or form interface for trip creation
+    - Validate date ranges (end date must be after start date)
+
+(2) **Manage Trip Details**
+    - Users can add, edit, or remove accommodations within a trip
+    - Users can add, edit, or remove transportation within a trip
+    - Users can add, edit, or remove planned activities within a trip
+    - Each detail type should have appropriate fields (e.g., hotel name, check-in/out for accommodations; flight number, departure/arrival for transportation; activity name, time, location for activities)
+
+(3) **Delete a Trip**
+    - Users can delete an entire trip
+    - Implement a confirmation dialog to prevent accidental data loss
+    - Dialog must clearly show trip details being deleted
+
+(4) **Trip List & Filters**
+    - Display all trips in a list or card layout
+    - Implement sorting by date (ascending/descending)
+    - Provide filters for upcoming trips vs past trips
+    - Include keyword search functionality to filter trips by destination or description
+
+(5) **Itinerary Overview**
+    - Show a visual itinerary timeline or daily breakdown of the trip
+    - Highlight travel days and planned activities chronologically
+    - Display activities grouped by day with clear time markers
+    - Make the timeline visually distinct and easy to scan
+
+**Technical Requirements**
+
+- **Programming Language**: React.js with TypeScript
+- **Page Style**: Modern, travel-oriented web application interface
+- **Layout**: Clean and visually appealing, with an overall color tone of light background and calm accent colors inspired by travel themes (e.g., sky blue, sandy beige, ocean teal)
+- **Responsiveness**: UI must be responsive, intuitive, and easy to scan on various screen sizes
+- **Code Documentation**: Include comprehensive comments explaining:
+  - Layout structure and component hierarchy
+  - Spacing system (margins, padding conventions)
+  - Typography hierarchy (heading levels, font sizes, weights)
+  - Color palette (primary, secondary, accent, neutral colors with hex codes)
+  - Component design decisions and state management approach
+- **Project Structure**: Use a clear, modular project structure with separate folders for components, types, utils, and context/state management
+
+**Startup Script Requirements**
+
+- Generate a `start.bat` file that can start the project on Windows with a single click or command
+- The script must automatically open the default browser to view the page
+- **Critical**: Configure the application to run on port **3001** (not the default port)
+- Ensure the startup process is simple with no hidden dependencies or complex configuration
+- The script should handle dependency installation if needed
+
+**Documentation Requirements**
+
+Generate a complete `README.md` file containing:
+
+1. **Project Overview**: Brief description of the real-world use case
+2. **Features List**: Detailed explanation of how each of the 5 features is implemented, including:
+   - Component structure for each feature
+   - State management approach
+   - Key interactions and user flows
+3. **Setup Instructions**: Clear step-by-step instructions on how to:
+   - Install dependencies (if any)
+   - Run `start.bat` to view the UI
+   - Expected behavior when application starts
+4. **Environment Requirements**: List all dependencies, required software (Node.js version, npm/yarn), and any environment setup
+5. **Technology Stack**: List all libraries, frameworks, and tools used
+6. **Project Structure**: Document the folder structure and purpose of each directory
+7. **Color Palette & Design System**: Document the color scheme, typography choices, and spacing system used
+
+**Code Quality Standards**
+
+- **Clean Code**: All code must be production-ready with intuitive naming conventions
+- **Complete Comments**: Add inline comments for complex logic, component props, and business logic
+- **Self-Explanatory**: UI output and any console logs should be clear and descriptive
+- **Type Safety**: Leverage TypeScript for all components, interfaces, and utility functions
+- **No Placeholders**: No TODOs, incomplete features, or placeholder implementations
+
+**Step-by-Step Implementation Instructions**
+
+Execute the following steps completely in one interaction:
+
+1. **Project Initialization**
+   - Create `package.json` with all necessary dependencies (React, TypeScript, React Scripts, etc.)
+   - Create `tsconfig.json` with appropriate TypeScript configuration
+   - Set up project structure with src/, public/, and component folders
+
+2. **Type Definitions**
+   - Define TypeScript interfaces for Trip, Accommodation, Transportation, Activity
+   - Create type definitions for component props and state
+   - Store all types in a centralized types file
+
+3. **State Management**
+   - Implement React Context or state management solution for trip data
+   - Create actions for CRUD operations on trips and their details
+   - Include sample/seed data for demonstration purposes (at least 2-3 sample trips)
+
+4. **Component Development**
+   - Create reusable UI components (buttons, cards, modals, form inputs)
+   - Implement feature-specific components:
+     - TripForm (for creating trips)
+     - TripCard (for displaying trip summaries)
+     - TripDetail (for managing trip details)
+     - TripFilters (for search and filtering)
+     - ItineraryTimeline (for visual timeline display)
+     - DeleteConfirmDialog (for deletion confirmation)
+   - Style each component with corresponding CSS files
+
+5. **Application Assembly**
+   - Create main App component that orchestrates all features
+   - Implement routing or view switching between list and detail views
+   - Connect all components to state management
+   - Ensure all 5 features are fully integrated and functional
+
+6. **Styling & Theme**
+   - Create global CSS with travel-inspired color palette
+   - Implement consistent spacing system (e.g., 4px or 8px base unit)
+   - Define typography scale with clear hierarchy
+   - Ensure responsive design with appropriate breakpoints
+   - Add visual polish (transitions, hover states, focus indicators)
+
+7. **Startup Script**
+   - Create `start.bat` with commands to:
+     - Install dependencies if needed
+     - Set PORT environment variable to 3001
+     - Start the development server
+     - Open browser to http://localhost:3001
+   - Ensure the script works on Windows without manual intervention
+
+8. **Documentation**
+   - Write comprehensive README.md as specified above
+   - Include code comments throughout all files
+   - Document design decisions in CSS files
+
+9. **Verification**
+   - Ensure all 5 features are fully implemented and functional
+   - Verify the application runs on port 3001
+   - Confirm `start.bat` successfully launches the application
+   - Check that sample data is pre-loaded for immediate testing
+
+**Output Specification**
+
+Deliver a complete project with the following file structure (create all files):
+
+```
+/
+├── package.json              # Dependencies including React, TypeScript, React Scripts
+├── tsconfig.json             # TypeScript configuration
+├── start.bat                 # Windows startup script (configured for port 3001)
+├── README.md                 # Complete documentation
+├── public/
+│   └── index.html           # HTML template
+└── src/
+    ├── index.tsx            # Application entry point
+    ├── index.css            # Global styles with color palette
+    ├── App.tsx              # Main application component
+    ├── App.css              # Main app styles
+    ├── types/
+    │   └── index.ts         # All TypeScript interfaces
+    ├── context/
+    │   └── TripContext.tsx  # State management
+    ├── data/
+    │   └── sampleData.ts    # Sample trip data for demo
+    ├── utils/
+    │   └── index.ts         # Utility functions (date formatting, etc.)
+    └── components/
+        ├── common/          # Reusable UI components (Button, Card, Input, Modal, etc.)
+        └── trip/            # Feature-specific components (TripForm, TripCard, TripDetail, etc.)
+```
+
+**Constraints & Preferences**
+
+- **Port Configuration**: Application MUST run on port 3001 (critical requirement)
+- **No External APIs**: Use local state management, no backend or API calls required
+- **Browser Compatibility**: Ensure compatibility with modern browsers (Chrome, Firefox, Edge)
+- **Performance**: Optimize for smooth interactions, avoid unnecessary re-renders
+- **Accessibility**: Include basic accessibility features (semantic HTML, keyboard navigation, focus states)
+- **Sample Data**: Include at least 2-3 complete sample trips with various accommodations, transportation, and activities to demonstrate all features immediately upon launch
+
+**Design System Documentation**
+
+Within the code comments and README, document:
+
+- **Color Palette**: Primary, secondary, accent, neutral colors with hex codes and usage guidelines
+- **Typography**: Font family, size scale (h1-h6, body, small), weights, line heights
+- **Spacing**: Base unit (e.g., 8px) and multipliers for consistent margins/padding
+- **Component Patterns**: Reusable patterns for buttons, cards, forms, modals
+- **Layout Grid**: Container widths, breakpoints for responsive design
+
+**Critical Final Instructions**
+
+1. Create ALL files specified in the output specification
+2. Ensure the application is configured to run on **port 3001**
+3. Include complete, functional implementations of all 5 features
+4. Provide working sample data for immediate testing
+5. Make `start.bat` fully functional for one-click Windows startup
+6. Write comprehensive documentation in README.md
+7. Add detailed code comments throughout
+8. Verify the entire application is production-ready and requires no additional iterations
+
+This prompt must result in a complete, executable application that can be immediately started using `start.bat` and viewed at http://localhost:3001 with all features fully functional and populated with sample data.

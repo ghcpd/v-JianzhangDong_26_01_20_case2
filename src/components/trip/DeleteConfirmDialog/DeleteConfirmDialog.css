@@ -1,0 +1,29 @@
+/**
+ * =============================================================================
+ * DELETE CONFIRM DIALOG STYLES
+ * =============================================================================
+ */
+
+.delete-confirm {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.delete-confirm__icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.delete-confirm__message {
+  font-size: 1.063rem;
+  color: #1A2B3C;
+  margin: 0 0 0.75rem 0;
+}
+
+.delete-confirm__warning {
+  font-size: 0.875rem;
+  color: #7F8C8D;
+  margin: 0;
+  line-height: 1.5;
+}

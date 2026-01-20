@@ -1,0 +1,27 @@
+/**
+ * =============================================================================
+ * TRIP FORM STYLES
+ * =============================================================================
+ * 
+ * Styling for the TripForm modal component.
+ * 
+ * =============================================================================
+ */
+
+.trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.trip-form__date-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 480px) {
+  .trip-form__date-row {
+    grid-template-columns: 1fr;
+  }
+}
