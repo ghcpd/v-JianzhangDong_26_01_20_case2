@@ -1,0 +1,317 @@
+/**
+ * =============================================================================
+ * ITINERARY TIMELINE STYLES
+ * =============================================================================
+ * 
+ * Styling for the ItineraryTimeline component.
+ * 
+ * Design Notes:
+ * - Vertical timeline with day markers
+ * - Connected line between days
+ * - Card-based activity display
+ * - Category-based color coding
+ * 
+ * =============================================================================
+ */
+
+.itinerary-timeline {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.itinerary-timeline__title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: #1A2B3C;
+}
+
+.itinerary-timeline__subtitle {
+  margin: 0 0 2rem 0;
+  font-size: 0.938rem;
+  color: #7F8C8D;
+}
+
+.itinerary-timeline__empty {
+  text-align: center;
+  padding: 3rem;
+  color: #7F8C8D;
+}
+
+.itinerary-timeline__empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+/* Day Container */
+.itinerary-day {
+  position: relative;
+  padding-left: 3.5rem;
+  padding-bottom: 2rem;
+}
+
+.itinerary-day:last-child {
+  padding-bottom: 0;
+}
+
+.itinerary-day--travel {
+  background-color: #F0F9FF;
+  margin: 0 -1.5rem;
+  padding-left: 5rem;
+  padding-right: 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Day Header */
+.itinerary-day__header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.itinerary-day__marker {
+  position: absolute;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.itinerary-day--travel .itinerary-day__marker {
+  left: 1.5rem;
+}
+
+.itinerary-day__number {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4A90A4;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.itinerary-day--travel .itinerary-day__number {
+  background-color: #3498DB;
+}
+
+.itinerary-day__line {
+  width: 2px;
+  flex: 1;
+  min-height: 100%;
+  background-color: #E0E5EB;
+  position: absolute;
+  top: 2.5rem;
+  left: 1.25rem;
+  bottom: 0;
+}
+
+.itinerary-day--travel .itinerary-day__line {
+  left: 2.75rem;
+}
+
+.itinerary-day__date {
+  flex: 1;
+}
+
+.itinerary-day__date h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1A2B3C;
+}
+
+.itinerary-day__date span {
+  font-size: 0.875rem;
+  color: #7F8C8D;
+}
+
+.itinerary-day__badge {
+  display: inline-block;
+  margin-left: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  background-color: #E3F2FD;
+  color: #1976D2;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+/* Day Content */
+.itinerary-day__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.itinerary-day__section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.itinerary-day__no-activities {
+  padding: 1rem;
+  background-color: #F9FAFB;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.itinerary-day__no-activities p {
+  margin: 0;
+  color: #9CA3AF;
+  font-size: 0.875rem;
+}
+
+/* Event Card */
+.itinerary-event {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #F9FAFB;
+  border-radius: 10px;
+  border-left: 3px solid #4A90A4;
+}
+
+.itinerary-event--transport {
+  background-color: #FFF8E7;
+  border-left-color: #F39C12;
+}
+
+.itinerary-event__icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.itinerary-event__time-badge {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  border-radius: 6px;
+  align-self: flex-start;
+}
+
+.itinerary-event__details {
+  flex: 1;
+}
+
+.itinerary-event__details h4 {
+  margin: 0 0 0.375rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1A2B3C;
+}
+
+.itinerary-event__details p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #5D6D7E;
+}
+
+.itinerary-event__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem !important;
+}
+
+.itinerary-event__category {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.itinerary-event__location {
+  color: #7F8C8D !important;
+}
+
+.itinerary-event__notes {
+  margin-top: 0.5rem !important;
+  padding: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 6px;
+  font-style: italic;
+  font-size: 0.813rem !important;
+}
+
+/* Accommodation */
+.itinerary-day__accommodation {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background-color: #F0FDF4;
+  border-radius: 8px;
+  border: 1px solid #BBF7D0;
+}
+
+.itinerary-day__accommodation-icon {
+  font-size: 1.25rem;
+}
+
+.itinerary-day__accommodation-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.itinerary-day__accommodation-label {
+  font-size: 0.75rem;
+  color: #7F8C8D;
+}
+
+.itinerary-day__accommodation-name {
+  font-size: 0.938rem;
+  font-weight: 500;
+  color: #1A2B3C;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .itinerary-day {
+    padding-left: 3rem;
+  }
+
+  .itinerary-day__marker {
+    left: 0;
+  }
+
+  .itinerary-day__number {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.875rem;
+  }
+
+  .itinerary-day__line {
+    left: 1rem;
+  }
+
+  .itinerary-day--travel {
+    padding-left: 4rem;
+  }
+
+  .itinerary-day--travel .itinerary-day__marker {
+    left: 1rem;
+  }
+
+  .itinerary-day--travel .itinerary-day__line {
+    left: 2rem;
+  }
+
+  .itinerary-event {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .itinerary-event__time-badge {
+    align-self: flex-start;
+  }
+}

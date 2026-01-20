@@ -1,0 +1,117 @@
+/**
+ * =============================================================================
+ * TRIP FILTERS STYLES
+ * =============================================================================
+ * 
+ * Styling for the TripFilters component.
+ * 
+ * Design Notes:
+ * - Clean, compact design for filter controls
+ * - Search input with icon and clear button
+ * - Responsive layout that stacks on mobile
+ * 
+ * =============================================================================
+ */
+
+.trip-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  margin-bottom: 1.5rem;
+}
+
+/* Search Input */
+.trip-filters__search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.trip-filters__search-icon {
+  position: absolute;
+  left: 1rem;
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.trip-filters__search-input {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 2.75rem;
+  font-size: 0.938rem;
+  font-family: 'Inter', sans-serif;
+  color: #1A2B3C;
+  background-color: #F5F7F9;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.trip-filters__search-input::placeholder {
+  color: #9CA3AF;
+}
+
+.trip-filters__search-input:hover {
+  background-color: #EEF2F5;
+}
+
+.trip-filters__search-input:focus {
+  outline: none;
+  background-color: white;
+  border-color: #4A90A4;
+  box-shadow: 0 0 0 3px rgba(74, 144, 164, 0.15);
+}
+
+.trip-filters__search-clear {
+  position: absolute;
+  right: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: #E0E5EB;
+  border: none;
+  border-radius: 50%;
+  font-size: 1rem;
+  color: #5D6D7E;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.trip-filters__search-clear:hover {
+  background-color: #CBD5E0;
+  color: #2C3E50;
+}
+
+/* Filter Controls */
+.trip-filters__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.trip-filters__controls .select {
+  min-width: 160px;
+  flex: 0 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .trip-filters {
+    padding: 1rem;
+  }
+
+  .trip-filters__controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .trip-filters__controls .select {
+    min-width: 100%;
+  }
+}
